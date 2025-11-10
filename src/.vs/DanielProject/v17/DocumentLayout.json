@@ -1,0 +1,329 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\controllers\\documentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.domain\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|solutionrelative:danielproject.domain\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.application\\services.documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|solutionrelative:danielproject.application\\services.documents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.infrastructure\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|solutionrelative:danielproject.infrastructure\\dbseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.infrastructure\\persistence\\designtimefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|solutionrelative:danielproject.infrastructure\\persistence\\designtimefactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|solutionrelative:danielproject.infrastructure\\persistence\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.domain\\documentshare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|solutionrelative:danielproject.domain\\documentshare.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.domain\\documenttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{265DD55A-922D-5022-E7C3-9D35B3CF2801}|DanielProject.Domain\\DanielProject.Domain.csproj|solutionrelative:danielproject.domain\\documenttag.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.infrastructure\\repositories\\documentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|solutionrelative:danielproject.infrastructure\\repositories\\documentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{345CBFA4-04CE-4413-9C7E-99B1E25DE429}|DanielProject.Infrastructure\\DanielProject.Infrastructure.csproj|solutionrelative:danielproject.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.api\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{190219F1-12B2-10C9-198E-A07FAD05B225}|DanielProject.Api\\DanielProject.Api.csproj|solutionrelative:danielproject.api\\controllers\\auditcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.application\\services.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|solutionrelative:danielproject.application\\services.auth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.application\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|solutionrelative:danielproject.application\\abstractions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|c:\\users\\daniel\\downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\danielproject.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{030F6D4A-B58A-FAD9-39F9-7A7F63ECC261}|DanielProject.Application\\DanielProject.Application.csproj|solutionrelative:danielproject.application\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\Document.cs",
+              "RelativeDocumentMoniker": "DanielProject.Domain\\Document.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\Document.cs",
+              "RelativeToolTip": "DanielProject.Domain\\Document.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T02:15:34.291Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "DbSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\DbSeeder.cs",
+              "RelativeDocumentMoniker": "DanielProject.Infrastructure\\DbSeeder.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\DbSeeder.cs",
+              "RelativeToolTip": "DanielProject.Infrastructure\\DbSeeder.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADgvxwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T00:52:51.264Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "DanielProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "RelativeToolTip": "DanielProject.Infrastructure\\Persistence\\AppDbContext.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAwwCkAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:13:52.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DesignTimeFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Persistence\\DesignTimeFactory.cs",
+              "RelativeDocumentMoniker": "DanielProject.Infrastructure\\Persistence\\DesignTimeFactory.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Persistence\\DesignTimeFactory.cs",
+              "RelativeToolTip": "DanielProject.Infrastructure\\Persistence\\DesignTimeFactory.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBAAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T00:34:35.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Services.Documents.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Services.Documents.cs",
+              "RelativeDocumentMoniker": "DanielProject.Application\\Services.Documents.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Services.Documents.cs",
+              "RelativeToolTip": "DanielProject.Application\\Services.Documents.cs",
+              "ViewState": "AgIAAGUAAAAAAAAAAAA6wGcAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:06:07.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DocumentsController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\DocumentsController.cs",
+              "RelativeDocumentMoniker": "DanielProject.Api\\Controllers\\DocumentsController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\DocumentsController.cs",
+              "RelativeToolTip": "DanielProject.Api\\Controllers\\DocumentsController.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAQwCkAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T01:09:16.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DocumentShare.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\DocumentShare.cs",
+              "RelativeDocumentMoniker": "DanielProject.Domain\\DocumentShare.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\DocumentShare.cs",
+              "RelativeToolTip": "DanielProject.Domain\\DocumentShare.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T02:15:27.811Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DocumentTag.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\DocumentTag.cs",
+              "RelativeDocumentMoniker": "DanielProject.Domain\\DocumentTag.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Domain\\DocumentTag.cs",
+              "RelativeToolTip": "DanielProject.Domain\\DocumentTag.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T02:15:20.386Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "DanielProject.Api\\appsettings.json",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\appsettings.json",
+              "RelativeToolTip": "DanielProject.Api\\appsettings.json",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAADAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T01:37:22.272Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DocumentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Repositories\\DocumentRepository.cs",
+              "RelativeDocumentMoniker": "DanielProject.Infrastructure\\Repositories\\DocumentRepository.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\Repositories\\DocumentRepository.cs",
+              "RelativeToolTip": "DanielProject.Infrastructure\\Repositories\\DocumentRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAcwCMAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T01:23:49.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "DanielProject.Api\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "DanielProject.Api\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T21:11:35.823Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Dockerfile",
+              "RelativeDocumentMoniker": "DanielProject.Api\\Dockerfile",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Dockerfile",
+              "RelativeToolTip": "DanielProject.Api\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-09T21:06:00.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "DanielProject.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "DanielProject.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvxkAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:08:39.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DanielProject.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DanielProject.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-09T20:55:23.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AuditController.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\AuditController.cs",
+              "RelativeDocumentMoniker": "DanielProject.Api\\Controllers\\AuditController.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Api\\Controllers\\AuditController.cs",
+              "RelativeToolTip": "DanielProject.Api\\Controllers\\AuditController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:13:27.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Services.Auth.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Services.Auth.cs",
+              "RelativeDocumentMoniker": "DanielProject.Application\\Services.Auth.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Services.Auth.cs",
+              "RelativeToolTip": "DanielProject.Application\\Services.Auth.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:12:14.636Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Abstractions.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Abstractions.cs",
+              "RelativeDocumentMoniker": "DanielProject.Application\\Abstractions.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\Abstractions.cs",
+              "RelativeToolTip": "DanielProject.Application\\Abstractions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T20:03:23.603Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "DanielProject.Application\\DependencyInjection.cs",
+              "ToolTip": "C:\\Users\\Daniel\\Downloads\\edms-ddd-solution\\edms-ddd-solution\\src\\DanielProject.Application\\DependencyInjection.cs",
+              "RelativeToolTip": "DanielProject.Application\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T19:56:10.313Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

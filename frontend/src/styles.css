@@ -1,0 +1,21 @@
+:root { font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+body { margin: 0; background: #f7f8fa; color: #222; }
+.container { max-width: 1100px; margin: 0 auto; padding: 1rem; }
+.header, .footer { display: flex; align-items: center; justify-content: space-between; padding: 0.75rem 0; }
+.header nav a, .header nav button { margin-left: 0.75rem; text-decoration: none; color: #0a66c2; background: transparent; border: none; cursor: pointer; font-weight: 600; }
+.header nav button:hover, .header nav a:hover { text-decoration: underline; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 8px; padding: 1rem; margin: 0.5rem 0; }
+.table { width: 100%; border-collapse: collapse; }
+.table th, .table td { border-bottom: 1px solid #e5e7eb; padding: 0.5rem; text-align: left; }
+.table th { background: #fafafa; }
+.flex { display: flex; gap: 0.5rem; align-items: center; }
+.input, .select, .button { padding: 0.5rem 0.75rem; border-radius: 6px; border: 1px solid #d1d5db; }
+.input:focus, .select:focus { outline: none; border-color: #0a66c2; }
+.button { background: #0a66c2; color: white; border-color: #0a66c2; cursor: pointer; }
+.button.secondary { background: #f1f5f9; color: #111827; border-color: #cbd5e1; }
+.badge { display: inline-block; padding: 0.1rem 0.4rem; border-radius: 4px; background: #eef2ff; border: 1px solid #c7d2fe; font-size: 0.85rem; }
+.chip { background: #eef2ff; border: 1px solid #c7d2fe; padding: 0.2rem 0.5rem; border-radius: 999px; }
+.row { display: flex; gap: 1rem; align-items: center; flex-wrap: wrap; }
+form .row { margin-bottom: 0.75rem; }
+.pagination { display: flex; gap: 0.5rem; justify-content: flex-end; padding-top: 0.5rem; }
+textarea { width: 100%; min-height: 110px; }

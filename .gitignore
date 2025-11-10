@@ -1,0 +1,28 @@
+# General
+*.user
+*.suo
+*.swp
+*.tmp
+*.log
+.DS_Store
+
+# Node
+node_modules/
+dist/
+build/
+*.tgz
+
+# Dotnet
+bin/
+obj/
+*.db
+*.sqlite
+
+# Env
+.env
+.env.*
+secrets.json
+
+# IDE
+.vscode/
+.idea/

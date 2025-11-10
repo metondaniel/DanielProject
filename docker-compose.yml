@@ -1,0 +1,52 @@
+version: "3.9"
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: danielproject-sql
+    environment:
+      - SA_PASSWORD=D@nProject1
+      - ACCEPT_EULA=Y
+    ports:
+      - "1434:1433"
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P $$SA_PASSWORD -Q 'SELECT 1' -C"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+    volumes:
+      - mssql-data:/var/opt/mssql
+
+  api:
+    build:
+      context: .
+      dockerfile: ./src/DanielProject.Api/Dockerfile
+    container_name: danielproject-api
+    depends_on:
+      - sqlserver
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=DanielProjectDb;User Id=sa;Password=D@nProject1;TrustServerCertificate=True;Encrypt=False
+      - Jwt__Key=${JWT_KEY:-SuperSecretDevelopmentKey_ChangeMe}
+      - Jwt__Issuer=danielproject
+      - Jwt__Audience=danielproject
+      - Storage__RootPath=/app/storage
+      - CORS__AllowedOrigins=http://localhost:5173,http://127.0.0.1:5173
+    ports:
+      - "5001:8080"
+    volumes:
+      - ./storage:/app/storage
+
+  web:
+    build: ./frontend
+    container_name: danielproject-web
+    depends_on:
+      - api
+    environment:
+      - VITE_API_URL=http://localhost:5001/api/v1
+    ports:
+      - "5174:80"
+
+volumes:
+  mssql-data:
